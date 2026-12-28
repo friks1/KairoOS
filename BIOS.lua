@@ -4,7 +4,7 @@ AccessPin = "6767"
 
 Password = "Kairo"
 
-CurrentVersion = "InDev 2.0"
+CurrentVersion = "Pre-Alpha 1.0"
 
 ComputerName = os.getComputerLabel()
 
